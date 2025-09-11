@@ -1,0 +1,323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP .NET sem5\\optical\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|d:\\asp .net sem5\\optical\\optical\\admin_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\admin_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|d:\\asp .net sem5\\optical\\optical\\admin_dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\admin_dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__ASP_.NET_SEM5_OPTICAL_OPTICAL_APP_DATA_DATABASE.MDF/True/SqlTable/dbo.Products.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\admin_login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\admin_login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\masterpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\masterpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\masterpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\masterpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\Home.aspx",
+              "RelativeDocumentMoniker": "optical\\Home.aspx",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\Home.aspx",
+              "RelativeToolTip": "optical\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-06T16:36:54.125Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.Products [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/D__ASP_.NET_SEM5_OPTICAL_OPTICAL_APP_DATA_DATABASE.MDF/True/SqlTable/dbo.Products.sql",
+              "ToolTip": "dbo.Products [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-11T09:46:34.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "admin_dashboard.aspx.cs",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\admin_dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "optical\\admin_dashboard.aspx.cs",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\admin_dashboard.aspx.cs",
+              "RelativeToolTip": "optical\\admin_dashboard.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwBQAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T05:47:04.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\Web.config",
+              "RelativeDocumentMoniker": "optical\\Web.config",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\Web.config",
+              "RelativeToolTip": "optical\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-09-10T07:47:21.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "shop.aspx.cs",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\shop.aspx.cs",
+              "RelativeDocumentMoniker": "optical\\shop.aspx.cs",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\shop.aspx.cs",
+              "RelativeToolTip": "optical\\shop.aspx.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T06:33:39.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "admin_dashboard.aspx",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\admin_dashboard.aspx",
+              "RelativeDocumentMoniker": "optical\\admin_dashboard.aspx",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\admin_dashboard.aspx",
+              "RelativeToolTip": "optical\\admin_dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-10T03:54:37.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "shop.aspx",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\shop.aspx",
+              "RelativeDocumentMoniker": "optical\\shop.aspx",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\shop.aspx",
+              "RelativeToolTip": "optical\\shop.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-10T06:21:34.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "admin_login.aspx",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx",
+              "RelativeDocumentMoniker": "optical\\admin_login.aspx",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx",
+              "RelativeToolTip": "optical\\admin_login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-09T16:50:26.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "admin_login.aspx.cs",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx.cs",
+              "RelativeDocumentMoniker": "optical\\admin_login.aspx.cs",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx.cs",
+              "RelativeToolTip": "optical\\admin_login.aspx.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T16:50:53.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "signup.aspx.cs",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\signup.aspx.cs",
+              "RelativeDocumentMoniker": "optical\\signup.aspx.cs",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\signup.aspx.cs",
+              "RelativeToolTip": "optical\\signup.aspx.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:10:35.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MasterPage.master.cs",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\MasterPage.master.cs",
+              "RelativeDocumentMoniker": "optical\\MasterPage.master.cs",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\MasterPage.master.cs",
+              "RelativeToolTip": "optical\\MasterPage.master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:10:19.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "login.aspx.cs",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\login.aspx.cs",
+              "RelativeDocumentMoniker": "optical\\login.aspx.cs",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\login.aspx.cs",
+              "RelativeToolTip": "optical\\login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:09:53.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "login.aspx",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\login.aspx",
+              "RelativeDocumentMoniker": "optical\\login.aspx",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\login.aspx",
+              "RelativeToolTip": "optical\\login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-19T10:09:51.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "signup.aspx",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\signup.aspx",
+              "RelativeDocumentMoniker": "optical\\signup.aspx",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\signup.aspx",
+              "RelativeToolTip": "optical\\signup.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-18T06:28:21.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "About.aspx",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\About.aspx",
+              "RelativeDocumentMoniker": "optical\\About.aspx",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\About.aspx",
+              "RelativeToolTip": "optical\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-06T16:47:32.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MasterPage.master",
+              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\MasterPage.master",
+              "RelativeDocumentMoniker": "optical\\MasterPage.master",
+              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\MasterPage.master",
+              "RelativeToolTip": "optical\\MasterPage.master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-06T16:25:42.181Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
