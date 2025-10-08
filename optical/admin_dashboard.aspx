@@ -116,10 +116,23 @@
         </table>
     </div>
     <h4>Product List</h4>
-    <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="true" CssClass="table table-bordered">
 
+    <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="False"
+        CellPadding="5" GridLines="None" BorderStyle="Solid" BorderWidth="1px">
+        <Columns>
+            <asp:BoundField DataField="Id" HeaderText="ID" />
+            <asp:BoundField DataField="Name" HeaderText="Product Name" />
+            <asp:BoundField DataField="Description" HeaderText="Description" />
+            <asp:BoundField DataField="Price" HeaderText="Price" DataFormatString="{0:C}" />
+            <asp:TemplateField HeaderText="Product Image">
+                <ItemTemplate>
+                    <img src='<%# Eval("Image") %>' alt="Product Image" width="100" height="100" />
+                </ItemTemplate>
+            </asp:TemplateField>
+        </Columns>
     </asp:GridView>
-    
+
+
 
 
 </asp:Content>

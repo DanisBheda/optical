@@ -11,20 +11,42 @@ using System.Web.UI.WebControls;
 public partial class admin_dashboard : System.Web.UI.Page
 {
     string fnm;
+    SqlConnection con;
+    string constr = ConfigurationManager.ConnectionStrings["constr"].ConnectionString;
+    SqlDataAdapter da;
+    DataSet ds = new DataSet();
+    PagedDataSource pg;
+    DataList dataList1;
+
+    void getcon()
+    {
+        con = new SqlConnection(constr);
+        con.Open();
+    }
     private void LoadProducts()
     {
-        
-        string conStr = ConfigurationManager.ConnectionStrings["constr"].ConnectionString;
 
-        SqlConnection con = new SqlConnection(conStr);
- 
-            SqlDataAdapter da = new SqlDataAdapter("SELECT Id, Name, Description, Price, Image FROM Products", con);
-            DataTable dt = new DataTable();
-            da.Fill(dt);
+        getcon();
 
-            GridView1.DataSource = dt;
-            GridView1.DataBind();
+        string query = "select * from Products";
+        da = new SqlDataAdapter(query, con);
+        da.Fill(ds);
+        GridView1.DataSource = ds.Tables[0];
+        GridView1.DataBind();
+
+    }
         
+    void edit()
+    {
+        getcon();
+
+    }
+
+    void delete()
+    {
+        getcon();
+        int id = Convert.ToInt32(GridView1.SelectedRow.Cells[1].Text);
+        SqlCommand cmd = new SqlCommand("DELETE FROM Products where id = '"+id+"'", con);
     }
     protected void Page_Load(object sender, EventArgs e)
     {
@@ -39,6 +61,7 @@ public partial class admin_dashboard : System.Web.UI.Page
         if (flpImg.HasFile)
         {
             fnm = "productimg/" + flpImg.FileName;
+
             flpImg.SaveAs(Server.MapPath(fnm));
         }
     }
@@ -63,19 +86,22 @@ public partial class admin_dashboard : System.Web.UI.Page
             SqlConnection conn = new SqlConnection(s);
 
             conn.Open();
-            imgUpload();
 
+            imgUpload();
             SqlCommand cmd = new SqlCommand("INSERT INTO Products values('" + txtName.Text + "', '" + txtdesc.Text + "', '" + txtPrice.Text + "', '" + fnm + "')", conn);
+            
             cmd.ExecuteNonQuery();
             clear();
             lblMessage.Text = "Product Added Successfully";
             LoadProducts();
+
+
             
         }
     }
-
-    protected void DataList1_SelectedIndexChanged(object sender, EventArgs e)
+    void fillList()
     {
+        getcon();
 
     }
 }
