@@ -1,81 +1,81 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\ASP .NET sem5\\optical\\",
+  "WorkspaceRootPath": "D:\\rku_chrome_download\\optical\\danish\\optical\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|d:\\asp .net sem5\\optical\\optical\\admin_dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\admin_dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\rku_chrome_download\\optical\\danish\\optical\\optical|d:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\rku_chrome_download\\optical\\danish\\optical\\optical|solutionrelative:optical\\admin_dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\glass.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\glass.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\glass.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\contact.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\masterpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\masterpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\masterpage.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\masterpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\masterpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\masterpage.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\signup.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|d:\\asp .net sem5\\optical\\optical\\admin_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\admin_dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\admin_login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\admin_login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\ASP .NET sem5\\optical\\optical\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{AB4E60F1-4DC5-4D4F-B243-A53FFB29D5CD}|D:\\ASP .NET sem5\\optical\\optical|solutionrelative:optical\\signup.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     }
   ],
@@ -86,15 +86,15 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Home.aspx",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\Home.aspx",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\Home.aspx",
               "RelativeDocumentMoniker": "optical\\Home.aspx",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\Home.aspx",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\Home.aspx",
               "RelativeToolTip": "optical\\Home.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
@@ -103,48 +103,28 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "admin_dashboard.aspx.cs",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\admin_dashboard.aspx.cs",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_dashboard.aspx.cs",
               "RelativeDocumentMoniker": "optical\\admin_dashboard.aspx.cs",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\admin_dashboard.aspx.cs",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_dashboard.aspx.cs",
               "RelativeToolTip": "optical\\admin_dashboard.aspx.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAAwCkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-10T05:47:04.398Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "index.html",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\index.html",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\index.html",
               "RelativeDocumentMoniker": "optical\\index.html",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\index.html",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\index.html",
               "RelativeToolTip": "optical\\index.html",
               "ViewState": "AgIAABgAAAAAAAAAAAAAADYAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
@@ -154,9 +134,9 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "glass.html",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\glass.html",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\glass.html",
               "RelativeDocumentMoniker": "optical\\glass.html",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\glass.html",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\glass.html",
               "RelativeToolTip": "optical\\glass.html",
               "ViewState": "AgIAADAAAAAAAAAAAAAAADYAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
@@ -166,9 +146,9 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "contact.html",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\contact.html",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\contact.html",
               "RelativeDocumentMoniker": "optical\\contact.html",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\contact.html",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\contact.html",
               "RelativeToolTip": "optical\\contact.html",
               "ViewState": "AgIAACEAAAAAAAAAAAAAADYAAAA2AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
@@ -176,11 +156,23 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "admin_dashboard.aspx",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_dashboard.aspx",
+              "RelativeDocumentMoniker": "optical\\admin_dashboard.aspx",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_dashboard.aspx",
+              "RelativeToolTip": "optical\\admin_dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-10T03:54:37.453Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 11,
               "Title": "bootstrap.css",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\css\\bootstrap.css",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\css\\bootstrap.css",
               "RelativeDocumentMoniker": "optical\\css\\bootstrap.css",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\css\\bootstrap.css",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\css\\bootstrap.css",
               "RelativeToolTip": "optical\\css\\bootstrap.css",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
@@ -190,9 +182,9 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "shop.aspx",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\shop.aspx",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\shop.aspx",
               "RelativeDocumentMoniker": "optical\\shop.aspx",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\shop.aspx",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\shop.aspx",
               "RelativeToolTip": "optical\\shop.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
@@ -200,24 +192,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "admin_dashboard.aspx",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\admin_dashboard.aspx",
-              "RelativeDocumentMoniker": "optical\\admin_dashboard.aspx",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\admin_dashboard.aspx",
-              "RelativeToolTip": "optical\\admin_dashboard.aspx",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-09-10T03:54:37.453Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 10,
               "Title": "shop.aspx.cs",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\shop.aspx.cs",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\shop.aspx.cs",
               "RelativeDocumentMoniker": "optical\\shop.aspx.cs",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\shop.aspx.cs",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\shop.aspx.cs",
               "RelativeToolTip": "optical\\shop.aspx.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -227,9 +206,9 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "Web.config",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\Web.config",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\Web.config",
               "RelativeDocumentMoniker": "optical\\Web.config",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\Web.config",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\Web.config",
               "RelativeToolTip": "optical\\Web.config",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
@@ -239,9 +218,9 @@
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "admin_login.aspx",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_login.aspx",
               "RelativeDocumentMoniker": "optical\\admin_login.aspx",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_login.aspx",
               "RelativeToolTip": "optical\\admin_login.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
@@ -251,9 +230,9 @@
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "admin_login.aspx.cs",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx.cs",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_login.aspx.cs",
               "RelativeDocumentMoniker": "optical\\admin_login.aspx.cs",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\admin_login.aspx.cs",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\admin_login.aspx.cs",
               "RelativeToolTip": "optical\\admin_login.aspx.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAAQwBkAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -263,9 +242,9 @@
               "$type": "Document",
               "DocumentIndex": 12,
               "Title": "signup.aspx.cs",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\signup.aspx.cs",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\signup.aspx.cs",
               "RelativeDocumentMoniker": "optical\\signup.aspx.cs",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\signup.aspx.cs",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\signup.aspx.cs",
               "RelativeToolTip": "optical\\signup.aspx.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -275,9 +254,9 @@
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "MasterPage.master.cs",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\MasterPage.master.cs",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\MasterPage.master.cs",
               "RelativeDocumentMoniker": "optical\\MasterPage.master.cs",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\MasterPage.master.cs",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\MasterPage.master.cs",
               "RelativeToolTip": "optical\\MasterPage.master.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -287,9 +266,9 @@
               "$type": "Document",
               "DocumentIndex": 17,
               "Title": "login.aspx.cs",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\login.aspx.cs",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\login.aspx.cs",
               "RelativeDocumentMoniker": "optical\\login.aspx.cs",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\login.aspx.cs",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\login.aspx.cs",
               "RelativeToolTip": "optical\\login.aspx.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAYwBQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -299,9 +278,9 @@
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "login.aspx",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\login.aspx",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\login.aspx",
               "RelativeDocumentMoniker": "optical\\login.aspx",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\login.aspx",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\login.aspx",
               "RelativeToolTip": "optical\\login.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
@@ -311,9 +290,9 @@
               "$type": "Document",
               "DocumentIndex": 18,
               "Title": "signup.aspx",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\signup.aspx",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\signup.aspx",
               "RelativeDocumentMoniker": "optical\\signup.aspx",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\signup.aspx",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\signup.aspx",
               "RelativeToolTip": "optical\\signup.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
@@ -323,9 +302,9 @@
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "About.aspx",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\About.aspx",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\About.aspx",
               "RelativeDocumentMoniker": "optical\\About.aspx",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\About.aspx",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\About.aspx",
               "RelativeToolTip": "optical\\About.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
@@ -335,23 +314,12 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "MasterPage.master",
-              "DocumentMoniker": "D:\\ASP .NET sem5\\optical\\optical\\MasterPage.master",
+              "DocumentMoniker": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\MasterPage.master",
               "RelativeDocumentMoniker": "optical\\MasterPage.master",
-              "ToolTip": "D:\\ASP .NET sem5\\optical\\optical\\MasterPage.master",
+              "ToolTip": "D:\\rku_chrome_download\\optical\\danish\\optical\\optical\\MasterPage.master",
               "RelativeToolTip": "optical\\MasterPage.master",
-              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
               "WhenOpened": "2025-08-06T16:25:42.181Z"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": -1,
-          "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
             }
           ]
         }
